@@ -2,6 +2,10 @@
 
 Azərbaycan dilində şəxsi portfel. Təhsil platformaları, media interfeysləri və brauzer oyunlarından ibarət **10 layihə** və loqoları ilə **12 sosial profil** təqdim edir.
 
+[Portfeli aç](https://unecstudentshub.com/my-portfolio/)
+
+Layihə arxivi mövzuya görə filtrlənir. Seçilmiş layihələrin ətraflı pəncərələrində layihənin məqsədi, texnologiyaları, sayt və mənbə keçidləri göstərilir.
+
 ## Lokal işə salmaq
 
 Python 3 kifayətdir; sayt üçün paket quraşdırmaq və build etmək lazım deyil.
